@@ -1,14 +1,12 @@
 # Blumiga
 
-<!-- Badge opcional para deixar claro visualmente -->
 ![Status](https://img.shields.io/badge/status-arquivado--archived-red.svg)
-
-> **Aviso importante:** Este microframework foi **oficialmente arquivado** e não receberá mais atualizações, correções de bugs ou suporte para novas versões.
-
 [![PHPStan](https://github.com/profmugomes/blumiga/actions/workflows/phpstan.yml/badge.svg)](https://github.com/profmugomes/blumiga/actions/workflows/phpstan.yml)
 [![Tests](https://github.com/profmugomes/blumiga/actions/workflows/tests.yml/badge.svg)](https://github.com/profmugomes/blumiga/actions/workflows/tests.yml)
 [![PHP Version](https://img.shields.io/badge/php-%3E%3D%208.4-777bb4?logo=php&logoColor=white)](https://www.php.net/)
 [![License](https://img.shields.io/badge/license-MIT-blue?logo=opensourceinitiative&logoColor=white)](LICENSE)
+
+> **Aviso importante:** Este microframework foi **oficialmente arquivado** e não receberá mais atualizações, correções de bugs ou suporte para novas versões.
 
 Microframework MVC procedural para PHP, com suporte a MySQL/MariaDB via BlumigaDB.
 
